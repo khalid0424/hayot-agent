@@ -1,0 +1,18 @@
+# secrets / local config (НИКОГДА не публиковать)
+.env
+.env.bak
+*.bak
+
+# personal data (база, заметки, голосовые) — приватно
+vault/
+data/
+
+# audio / сгенерированное
+*.ogg
+*.mp3
+
+# python
+venv/
+__pycache__/
+*.pyc
+plugins/__pycache__/
